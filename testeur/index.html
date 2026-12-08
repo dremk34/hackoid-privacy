@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deviens testeur de Hackoid</title>
+<meta name="description" content="Rejoins le test fermé de HACKOID : Data Purge, jeu d'action-puzzle cyberpunk pour Android inspiré de Meteos. Gratuit, 3 étapes.">
+<meta property="og:title" content="Deviens testeur de HACKOID">
+<meta property="og:description" content="Jeu d'action-puzzle cyberpunk pour Android inspiré de Meteos. Test fermé gratuit, 3 étapes.">
+<meta name="theme-color" content="#07070f">
+<style>
+  :root{--bg:#07070f;--panel:#0e0f1d;--line:#1d2a3a;--ink:#e6f6ff;--mute:#9fb4bd;--cyan:#00f0ff;--pink:#ff2bd6;--gold:#ffc83d}
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(1200px 600px at 50% -200px,#16163a 0%,var(--bg) 60%);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
+  main{max-width:640px;margin:0 auto;padding:40px 20px 64px}
+  .kicker{font:600 12px/1 ui-monospace,Consolas,monospace;letter-spacing:.18em;color:var(--pink);text-transform:uppercase}
+  h1{font-size:34px;line-height:1.1;margin:10px 0 12px;color:var(--cyan);text-shadow:0 0 18px rgba(0,240,255,.35)}
+  .lead{color:var(--mute);margin:0 0 28px}
+  .facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 32px;padding:0;list-style:none}
+  .facts li{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;color:var(--ink)}
+  ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+  .step{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 18px 18px 64px;position:relative}
+  .step::before{content:attr(data-n);position:absolute;left:18px;top:16px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:var(--bg);background:var(--cyan);box-shadow:0 0 14px rgba(0,240,255,.5)}
+  .step h2{font-size:18px;margin:2px 0 6px}
+  .step p{margin:0 0 12px;color:var(--mute);font-size:15px}
+  .btn{display:inline-block;padding:11px 18px;border-radius:10px;background:var(--cyan);color:var(--bg);font-weight:700;text-decoration:none}
+  .btn:hover{filter:brightness(1.1)}
+  .btn.off{background:transparent;color:var(--mute);border:1px dashed var(--line);pointer-events:none}
+  .note{margin:28px 0 0;padding:14px 16px;border-left:3px solid var(--gold);background:rgba(255,200,61,.06);border-radius:6px;font-size:15px}
+  h3{color:var(--pink);font-size:18px;margin:40px 0 8px}
+  details{border-bottom:1px solid var(--line);padding:10px 0}
+  summary{cursor:pointer;font-weight:600}
+  details p{color:var(--mute);margin:8px 0 0;font-size:15px}
+  a{color:var(--cyan)}
+  footer{margin-top:40px;color:var(--mute);font-size:13px}
+</style>
+</head>
+<body>
+<main>
+  <div class="kicker">Test fermé · Android</div>
+  <h1>Deviens testeur de HACKOID</h1>
+  <p class="lead">Un jeu d'action-puzzle cyberpunk inspiré de Meteos, codé en solo depuis La Réunion. Pour sortir sur Google Play, il me faut des testeurs pendant 14 jours. Ça prend 2 minutes.</p>
+
+  <ul class="facts">
+    <li>Gratuit</li>
+    <li>Android 8 ou plus</li>
+    <li>Un compte Google</li>
+    <li>14 jours</li>
+  </ul>
+
+  <ol class="steps">
+    <li class="step" data-n="1">
+      <h2>Rejoins le groupe des testeurs</h2>
+      <p>Clique sur « Rejoindre le groupe » avec le <b>même compte Google que sur ton téléphone</b>. Sans ça, les étapes suivantes ne marcheront pas.</p>
+      <a class="btn" href="https://groups.google.com/g/hackoid-testeurs" target="_blank" rel="noopener">Rejoindre le groupe</a>
+    </li>
+    <li class="step" data-n="2">
+      <h2>Active le test</h2>
+      <p data-when-closed>Le test ouvre le <b>1er janvier 2027</b>. Rejoins le groupe dès maintenant : tu recevras un e-mail le jour J.</p>
+      <p data-when-open hidden>Ouvre le lien avec le même compte Google et appuie sur « Devenir testeur ».</p>
+      <a class="btn" data-opt-in href="https://play.google.com/apps/testing/com.tecomdom.hackoid" target="_blank" rel="noopener">Devenir testeur</a>
+    </li>
+    <li class="step" data-n="3">
+      <h2>Installe et joue</h2>
+      <p>Installe Hackoid depuis Google Play, puis lance une partie de temps en temps pendant 14 jours. Garde le jeu installé jusqu'à la fin du test.</p>
+      <a class="btn" data-opt-in href="https://play.google.com/store/apps/details?id=com.tecomdom.hackoid" target="_blank" rel="noopener">Installer Hackoid</a>
+    </li>
+  </ol>
+
+  <p class="note">Si un lien affiche « introuvable », vérifie que tu as bien rejoint le groupe (étape 1) avec le même compte Google, puis réessaie quelques minutes plus tard.</p>
+
+  <h3>Questions</h3>
+  <details><summary>Est-ce que c'est payant ?</summary><p>Non. Le jeu est gratuit, le test aussi. Aucun paiement n'est demandé.</p></details>
+  <details><summary>Que dois-je faire exactement ?</summary><p>Jouer quelques minutes de temps en temps et garder le jeu installé 14 jours. Si tu vois un bug ou si quelque chose te plaît (ou pas), dis-le-moi : ton avis compte.</p></details>
+  <details><summary>Qui voit mon adresse e-mail ?</summary><p>Seul le propriétaire du groupe (Tecomdom) voit la liste des membres. Elle sert uniquement à t'ouvrir l'accès au test.</p></details>
+  <details><summary>J'ai un iPhone, je peux tester ?</summary><p>Pas pour l'instant : Hackoid sort d'abord sur Android.</p></details>
+  <details><summary>Comment quitter le test ?</summary><p>Quand tu veux : quitte le groupe ou appuie sur « Quitter le programme » sur la page du test. Merci d'attendre la fin des 14 jours si possible.</p></details>
+
+  <footer>HACKOID : Data Purge — Tecomdom, La Réunion · <a href="../">Politique de confidentialité</a></footer>
+</main>
+<script>
+  /* Passer à true quand la version du test fermé est publiée dans Play Console */
+  var TEST_OUVERT = false;
+  if (TEST_OUVERT) {
+    document.querySelectorAll('[data-when-closed]').forEach(function (e) { e.hidden = true; });
+    document.querySelectorAll('[data-when-open]').forEach(function (e) { e.hidden = false; });
+  } else {
+    document.querySelectorAll('[data-opt-in]').forEach(function (a) { a.classList.add('off'); a.removeAttribute('href'); a.textContent = 'Disponible le 1er janvier'; });
+  }
+</script>
+</body>
+</html>
