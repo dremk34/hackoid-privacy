@@ -15,15 +15,15 @@
 <meta property="og:title" content="HACKOID : Data Purge — Deviens testeur">
 <meta property="og:description" content="Aligne. Décolle. Purge le réseau. Le jeu d'action-puzzle cyberpunk gratuit pour Android cherche ses premiers testeurs.">
 <meta property="og:url" content="https://dremk34.github.io/hackoid-privacy/testeur/">
-<meta property="og:image" content="https://dremk34.github.io/hackoid-privacy/testeur/og.png">
+<meta property="og:image" content="https://dremk34.github.io/hackoid-privacy/testeur/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Logo HACKOID Data Purge à côté d'un plateau de blocs néon">
+<meta property="og:image:alt" content="Bannière du jeu HACKOID Data Purge : logo néon, robot et blocs propulseurs">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="HACKOID : Data Purge — Deviens testeur">
 <meta name="twitter:description" content="Aligne. Décolle. Purge le réseau. Jeu d'action-puzzle cyberpunk gratuit pour Android.">
-<meta name="twitter:image" content="https://dremk34.github.io/hackoid-privacy/testeur/og.png">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect width='16' height='16' fill='%2305050d'/%3E%3Crect x='1' y='9' width='6' height='6' fill='%2300f0ff'/%3E%3Crect x='9' y='9' width='6' height='6' fill='%23ff2bd6'/%3E%3Crect x='5' y='1' width='6' height='6' fill='%23ffc83d'/%3E%3C/svg%3E">
+<meta name="twitter:image" content="https://dremk34.github.io/hackoid-privacy/testeur/og.jpg">
+<link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="fonts/press-start-2p.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/vt323.woff2" as="font" type="font/woff2" crossorigin>
@@ -53,7 +53,9 @@
       "playMode": ["SinglePlayer", "MultiPlayer"],
       "numberOfPlayers": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 2},
       "contentRating": "13+",
-      "image": "https://dremk34.github.io/hackoid-privacy/testeur/og.png",
+      "image": "https://dremk34.github.io/hackoid-privacy/testeur/img/icone.webp",
+      "screenshot": ["https://dremk34.github.io/hackoid-privacy/testeur/img/capture-1.webp", "https://dremk34.github.io/hackoid-privacy/testeur/img/capture-2.webp", "https://dremk34.github.io/hackoid-privacy/testeur/img/capture-3.webp", "https://dremk34.github.io/hackoid-privacy/testeur/img/capture-4.webp", "https://dremk34.github.io/hackoid-privacy/testeur/img/capture-5.webp", "https://dremk34.github.io/hackoid-privacy/testeur/img/capture-6.webp"],
+      "trailer": [{"@type": "VideoObject", "name": "Hackoid : combos et décollage de pile", "description": "Extrait de gameplay de Hackoid : le joueur enchaîne les alignements, NICE et INSANE, et envoie ses blocs chez le robot.", "thumbnailUrl": "https://dremk34.github.io/hackoid-privacy/testeur/img/jeu-1.webp", "contentUrl": "https://dremk34.github.io/hackoid-privacy/testeur/img/jeu-1.mp4", "uploadDate": "2026-12-08", "duration": "PT10S", "inLanguage": "fr"}, {"@type": "VideoObject", "name": "Hackoid : arrivée du boss MÉGA MAGMA", "description": "Extrait de gameplay de Hackoid : alerte boss et arrivée de MÉGA MAGMA, le boss du monde 14.", "thumbnailUrl": "https://dremk34.github.io/hackoid-privacy/testeur/img/jeu-2.webp", "contentUrl": "https://dremk34.github.io/hackoid-privacy/testeur/img/jeu-2.mp4", "uploadDate": "2026-12-08", "duration": "PT9S", "inLanguage": "fr"}, {"@type": "VideoObject", "name": "Hackoid : victoire contre un boss", "description": "Extrait de gameplay de Hackoid : le boss est hacké, sa planète explose et l'écran de victoire s'affiche.", "thumbnailUrl": "https://dremk34.github.io/hackoid-privacy/testeur/img/jeu-3.webp", "contentUrl": "https://dremk34.github.io/hackoid-privacy/testeur/img/jeu-3.mp4", "uploadDate": "2026-12-08", "duration": "PT11S", "inLanguage": "fr"}],
       "url": "https://dremk34.github.io/hackoid-privacy/testeur/",
       "author": {"@id": "https://dremk34.github.io/hackoid-privacy/#tecomdom"},
       "publisher": {"@id": "https://dremk34.github.io/hackoid-privacy/#tecomdom"},
@@ -181,7 +183,7 @@ h1 small{display:block;font-size:.3em;letter-spacing:.32em;color:var(--pink);tex
 .free b{color:var(--gold);font-weight:400}
 
 /* ===== Démo jouable ===== */
-.arcade{padding:16px 16px 14px;max-width:420px;width:100%;justify-self:center}
+.arcade{padding:16px 16px 14px;max-width:380px;width:100%;justify-self:center}
 .arcade .top{display:flex;justify-content:space-between;font:10px var(--px);margin-bottom:10px;color:var(--mute)}
 .arcade .top b{color:var(--gold);font-weight:400}
 .arcade .top .cb{color:var(--pink)}
@@ -192,6 +194,41 @@ h1 small{display:block;font-size:.3em;letter-spacing:.32em;color:var(--pink);tex
 .arcade .cap{font-size:19px;color:var(--mute);margin:10px 2px 0;text-align:center}
 .toast{position:absolute;inset:auto 10px 44px 10px;background:#000d;padding:14px;text-align:center;font:10px/1.7 var(--px);color:var(--gold);box-shadow:0 0 0 3px var(--gold);display:none}
 .toast a{display:inline-block;margin-top:8px;color:#031018;background:var(--gold);padding:8px 10px;text-decoration:none}
+
+/* ===== Téléphone + vidéos ===== */
+.phone{position:relative;width:100%;max-width:300px;aspect-ratio:1220/2712;border-radius:34px;padding:10px;background:#0a0b16;
+  box-shadow:0 0 0 2px #2a3358,0 0 0 6px #05050d,0 0 0 8px var(--cyan),0 0 46px rgba(0,240,255,.35),0 30px 60px rgba(0,0,0,.6)}
+.phone.pk{box-shadow:0 0 0 2px #2a3358,0 0 0 6px #05050d,0 0 0 8px var(--pink),0 0 46px rgba(255,43,214,.35),0 30px 60px rgba(0,0,0,.6)}
+.phone.gd{box-shadow:0 0 0 2px #2a3358,0 0 0 6px #05050d,0 0 0 8px var(--gold),0 0 46px rgba(255,200,61,.3),0 30px 60px rgba(0,0,0,.6)}
+.phone video,.phone img{display:block;width:100%;height:100%;object-fit:cover;border-radius:26px;background:#000}
+.phone .rec{position:absolute;top:22px;left:22px;font:9px var(--px);color:#fff;background:#000b;padding:5px 7px;display:flex;gap:6px;align-items:center}
+.phone .rec i{width:8px;height:8px;background:var(--red);border-radius:50%;animation:tri 1s steps(2) infinite}
+.herophone{justify-self:center;display:flex;flex-direction:column;align-items:center;gap:16px}
+.herophone .phone{max-width:290px}
+.herophone .cap{font-size:19px;color:var(--mute);text-align:center;margin:0}
+.clips{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;justify-items:center}
+.clip{display:flex;flex-direction:column;align-items:center;gap:14px;width:100%}
+.clip h3{margin:0;font:400 11px/1.5 var(--px);color:#fff;text-align:center}
+.clip p{margin:-6px 0 0;font-size:19px;color:var(--mute);text-align:center;line-height:1.15}
+@media(max-width:820px){.clips{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:20px;padding:12px 4px 18px;margin:0 -18px;padding-left:18px;padding-right:18px}
+  .clip{flex:0 0 72%;scroll-snap-align:center}}
+.gal{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:16px 18px 22px;margin:30px -18px 0;scrollbar-color:var(--pink) #0a0c1d}
+.gal figure{flex:0 0 auto;width:min(62vw,250px);margin:0;scroll-snap-align:center}
+.gal img{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;box-shadow:0 0 0 3px var(--line),0 0 24px rgba(0,240,255,.12);cursor:zoom-in;transition:transform .15s}
+.gal img:hover{transform:translateY(-4px);box-shadow:0 0 0 3px var(--cyan),0 0 30px rgba(0,240,255,.35)}
+.gal figcaption{font:9px/1.6 var(--px);color:var(--mute);margin-top:10px;text-align:center}
+.galnav{display:flex;justify-content:center;gap:10px;margin-top:4px;font:9px var(--px);color:var(--mute)}
+.lb{position:fixed;inset:0;z-index:90;background:#000e;display:none;align-items:center;justify-content:center;padding:20px;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-height:92vh;max-width:92vw;box-shadow:0 0 0 3px var(--cyan),0 0 40px rgba(0,240,255,.4)}
+.banner{margin-top:30px;display:block;width:100%;height:auto;box-shadow:0 0 0 3px var(--line)}
+.trainer{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;margin-top:30px}
+.trainer .txt h3{font:400 12px/1.5 var(--px);color:var(--cyan);margin:0 0 10px}
+.trainer .txt p{color:var(--mute);margin:0 0 10px}
+@media(max-width:820px){.trainer{grid-template-columns:1fr}}
+.item video{display:block;width:100%;aspect-ratio:540/408;object-fit:cover;margin:-6px 0 14px;background:#000}
+.brand{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.brand img{width:64px;height:64px;border-radius:14px;box-shadow:0 0 0 2px var(--cyan),0 0 22px rgba(0,240,255,.45)}
 
 /* ===== Sections ===== */
 section{margin-top:84px;scroll-margin-top:70px}
@@ -305,7 +342,7 @@ footer .cr{font:9px/2 var(--px);color:#56607e}
   <!-- ============ ÉCRAN TITRE ============ -->
   <header class="title">
     <div>
-      <span class="badge"><i></i>RECRUTEMENT TESTEURS · ANDROID</span>
+      <div class="brand"><img src="img/icone.webp" width="64" height="64" alt="Icône du jeu Hackoid"><span class="badge"><i></i>RECRUTEMENT TESTEURS · ANDROID</span></div>
       <h1><span class="g">HACKOID</span><small>DATA PURGE</small></h1>
       <p class="lead">Le réseau est infecté. <b>Aligne les blocs, fais décoller ta pile, purge les données</b> avant qu'elles ne t'écrasent.</p>
       <p class="lead2">HACKOID : Data Purge est un jeu d'action-puzzle cyberpunk gratuit pour Android. Avant sa sortie sur Google Play, il cherche ses premiers testeurs. Toi, peut-être.</p>
@@ -315,15 +352,12 @@ footer .cr{font:9px/2 var(--px);color:#56607e}
       </div>
     </div>
 
-    <div class="arcade pf c" aria-label="Mini démo jouable de Hackoid">
-      <div class="top"><span>DEMO</span><span>COMBO <b class="cb" id="dCombo">×1</b></span><span>PURGE <b id="dScore">0</b></span></div>
-      <div class="screen" id="screen">
-        <canvas id="cv" width="280" height="400" aria-label="Plateau de blocs : glisse un bloc vers le haut ou le bas pour aligner trois couleurs identiques"></canvas>
-        <span class="mode" id="dMode">DEMO AUTO</span>
-        <span class="hint" id="dHint">GLISSE UN BLOC</span>
-        <div class="toast" id="dToast">PAS MAL, HACKER.<br>LE VRAI JEU T'ATTEND.<br><a href="#mission">REJOINDRE ▶</a></div>
+    <div class="herophone">
+      <div class="phone">
+        <video src="img/jeu-1.mp4" poster="img/jeu-1.webp" autoplay muted loop playsinline preload="metadata" aria-label="Extrait de gameplay de Hackoid"></video>
+        <span class="rec"><i></i>GAMEPLAY</span>
       </div>
-      <p class="cap">Essaie : glisse un bloc vers le haut ou le bas pour en aligner 3 de la même couleur.</p>
+      <p class="cap">Vraie partie, filmée sur Android</p>
     </div>
   </header>
 
@@ -341,9 +375,29 @@ footer .cr{font:9px/2 var(--px);color:#56607e}
     </div>
   </section>
 
+  <!-- ============ APERÇU ============ -->
+  <section id="apercu" class="rv" aria-labelledby="h-apercu">
+    <div class="sh"><span class="no">02</span><h2 id="h-apercu">Aperçu en jeu</h2></div>
+    <p class="intro">Des extraits filmés directement sur téléphone. Ce que tu vas jouer, sans montage.</p>
+    <div class="clips">
+      <div class="clip"><div class="phone"><video src="img/jeu-1.mp4" poster="img/jeu-1.webp" muted loop playsinline preload="none" data-lazy aria-label="Gameplay : combos et décollage de pile"></video></div><h3>COMBOS</h3><p>Enchaîne les alignements et envoie tes blocs chez le robot.</p></div>
+      <div class="clip"><div class="phone pk"><video src="img/jeu-2.mp4" poster="img/jeu-2.webp" muted loop playsinline preload="none" data-lazy aria-label="Gameplay : arrivée d'un boss MÉGA"></video></div><h3>BOSS MEGA</h3><p>Un robot géant t'attend à la fin de chaque monde.</p></div>
+      <div class="clip"><div class="phone gd"><video src="img/jeu-3.mp4" poster="img/jeu-3.webp" muted loop playsinline preload="none" data-lazy aria-label="Gameplay : victoire"></video></div><h3>VICTOIRE</h3><p>Hacke le boss, fais exploser sa planète, décroche tes étoiles.</p></div>
+    </div>
+    <div class="gal" id="gal" aria-label="Captures d'écran du jeu">
+      <figure><img src="img/capture-1.webp" width="540" height="960" loading="lazy" alt="Capture Hackoid : aligne 3 blocs et fais tout décoller"><figcaption>ALIGNE ET DECOLLE</figcaption></figure>
+      <figure><img src="img/capture-2.webp" width="540" height="960" loading="lazy" alt="Capture Hackoid : envoie tes blocs chez l'adversaire"><figcaption>ENVOIE TES BLOCS</figcaption></figure>
+      <figure><img src="img/capture-3.webp" width="540" height="960" loading="lazy" alt="Capture Hackoid : un boss MÉGA à la fin de chaque monde"><figcaption>BOSS MEGA</figcaption></figure>
+      <figure><img src="img/capture-4.webp" width="540" height="960" loading="lazy" alt="Capture Hackoid : 160 niveaux dans 20 mondes"><figcaption>160 NIVEAUX</figcaption></figure>
+      <figure><img src="img/capture-5.webp" width="540" height="960" loading="lazy" alt="Capture Hackoid : débloque des POWERS et des boosters"><figcaption>POWERS</figcaption></figure>
+      <figure><img src="img/capture-6.webp" width="540" height="960" loading="lazy" alt="Capture Hackoid : contre l'IA, à deux ou en Wi-Fi"><figcaption>DUELS</figcaption></figure>
+    </div>
+    <div class="galnav" aria-hidden="true">◀ FAIS GLISSER ▶</div>
+  </section>
+
   <!-- ============ DOSSIER ============ -->
   <section id="jeu" class="rv" aria-labelledby="h-jeu">
-    <div class="sh"><span class="no">02</span><h2 id="h-jeu">Dossier du jeu</h2></div>
+    <div class="sh"><span class="no">03</span><h2 id="h-jeu">Dossier du jeu</h2></div>
     <p class="intro">Des blocs de données tombent sur ton plateau. Aligne-en trois de la même couleur : ils s'allument comme des propulseurs et toute la pile décolle. Chaque bloc qui sort par le haut tombe chez ton adversaire. Le premier qui déborde a perdu.</p>
     <div class="stats">
       <div class="st pf g"><div class="n" data-to="160">160</div><div class="k">Niveaux</div><div class="d">Une campagne complète</div></div>
@@ -365,11 +419,29 @@ footer .cr{font:9px/2 var(--px);color:#56607e}
         <li>Aligne encore en plein vol pour pousser plus fort et monter le combo jusqu'à ×8.</li>
       </ol>
     </div>
+    <div class="trainer">
+      <div class="txt">
+        <h3>Salle d'entraînement</h3>
+        <p>Une version simplifiée du principe, jouable ici même. Glisse un bloc vers le haut ou le bas pour en aligner 3 de la même couleur.</p>
+        <p>Le vrai jeu ajoute les robots, les POWERS, les boss et 14 types de blocs spéciaux.</p>
+      </div>
+    <div class="arcade pf c" aria-label="Mini démo jouable">
+      <div class="top"><span>DEMO</span><span>COMBO <b class="cb" id="dCombo">×1</b></span><span>PURGE <b id="dScore">0</b></span></div>
+      <div class="screen" id="screen">
+        <canvas id="cv" width="280" height="400" aria-label="Plateau de blocs : glisse un bloc vers le haut ou le bas pour aligner trois couleurs identiques"></canvas>
+        <span class="mode" id="dMode">DEMO AUTO</span>
+        <span class="hint" id="dHint">GLISSE UN BLOC</span>
+        <div class="toast" id="dToast">PAS MAL, HACKER.<br>LE VRAI JEU T'ATTEND.<br><a href="#mission">REJOINDRE ▶</a></div>
+      </div>
+      <p class="cap">Essaie : glisse un bloc vers le haut ou le bas pour en aligner 3 de la même couleur.</p>
+    </div>
+    </div>
+    <img class="banner" src="img/banniere.webp" width="1024" height="500" loading="lazy" alt="Bannière officielle de HACKOID : Data Purge">
   </section>
 
   <!-- ============ MISSION ============ -->
   <section id="mission" class="rv" aria-labelledby="h-mission">
-    <div class="sh"><span class="no">03</span><h2 id="h-mission">Mission : rejoindre les testeurs</h2></div>
+    <div class="sh"><span class="no">04</span><h2 id="h-mission">Mission : rejoindre les testeurs</h2></div>
     <div class="quest pf g">
       <div class="qbar"><span>PROGRESSION</span><div class="bar"><div class="fill" id="qFill"></div></div><b id="qTxt">0/3</b></div>
       <ol class="obj">
@@ -405,9 +477,9 @@ footer .cr{font:9px/2 var(--px);color:#56607e}
 
   <!-- ============ LOOT ============ -->
   <section id="recompenses" class="rv" aria-labelledby="h-loot">
-    <div class="sh"><span class="no">04</span><h2 id="h-loot">Récompenses du testeur</h2></div>
+    <div class="sh"><span class="no">05</span><h2 id="h-loot">Récompenses du testeur</h2></div>
     <div class="loot">
-      <div class="item pf g"><canvas class="ico" data-ico="key" width="14" height="14" aria-hidden="true"></canvas><div class="rar r-leg">LEGENDAIRE</div><h3>Accès anticipé</h3><p>Tu joues à HACKOID avant sa sortie publique, avant tout le monde.</p></div>
+      <div class="item pf g"><video src="img/coffre.mp4" muted loop playsinline autoplay preload="none" data-lazy aria-label="Animation du coffre du jour dans Hackoid"></video><div class="rar r-leg">LEGENDAIRE</div><h3>Accès anticipé</h3><p>Tu joues à HACKOID avant sa sortie publique, avant tout le monde.</p></div>
       <div class="item pf p"><canvas class="ico" data-ico="chart" width="14" height="14" aria-hidden="true"></canvas><div class="rar r-epi">EPIQUE</div><h3>Ta partie compte</h3><p>Ta progression et tes statistiques servent à équilibrer les 160 niveaux.</p></div>
       <div class="item pf c"><canvas class="ico" data-ico="chat" width="14" height="14" aria-hidden="true"></canvas><div class="rar r-rare">RARE</div><h3>Ton avis change le jeu</h3><p>Un bug, une idée, un niveau qui t'a rendu fou : je lis tout et je corrige.</p></div>
     </div>
@@ -415,7 +487,7 @@ footer .cr{font:9px/2 var(--px);color:#56607e}
 
   <!-- ============ FAQ ============ -->
   <section id="faq" class="rv" aria-labelledby="h-faq">
-    <div class="sh"><span class="no">05</span><h2 id="h-faq">Terminal d'aide</h2></div>
+    <div class="sh"><span class="no">06</span><h2 id="h-faq">Terminal d'aide</h2></div>
     <div class="term pf">
       <div class="tb" aria-hidden="true"><i></i><i></i><i></i>&nbsp;hackoid@aide:~$</div>
       <div class="body">
@@ -432,7 +504,7 @@ footer .cr{font:9px/2 var(--px);color:#56607e}
 
   <!-- ============ FICHE ============ -->
   <section id="fiche" class="rv" aria-labelledby="h-fiche">
-    <div class="sh"><span class="no">06</span><h2 id="h-fiche">Fiche technique</h2></div>
+    <div class="sh"><span class="no">07</span><h2 id="h-fiche">Fiche technique</h2></div>
     <dl class="facts pf">
       <dt>Jeu</dt><dd>HACKOID : Data Purge</dd>
       <dt>Genre</dt><dd>Action-puzzle, duel, univers cyberpunk néon</dd>
@@ -545,6 +617,20 @@ var TEST_OUVERT = false;
   /* ---------- Continue ? ---------- */
   var cd = document.getElementById('cd'), cn = 9;
   if (!RM) setInterval(function () { cn = cn <= 0 ? 9 : cn - 1; cd.textContent = cn; }, 1000);
+
+  /* ---------- Vidéos : lecture à l'écran seulement ---------- */
+  var vio = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) {
+    es.forEach(function (e) { var v = e.target;
+      if (e.isIntersecting) { if (v.preload === 'none') v.preload = 'auto'; var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+      else v.pause(); });
+  }, { threshold: .35 }) : null;
+  document.querySelectorAll('video').forEach(function (v) { if (RM) { v.removeAttribute('autoplay'); v.controls = true; return; } vio ? vio.observe(v) : v.play(); });
+
+  /* ---------- Galerie plein écran ---------- */
+  var lb = document.createElement('div'); lb.className = 'lb'; lb.innerHTML = '<img alt="">'; document.body.appendChild(lb);
+  document.querySelectorAll('#gal img').forEach(function (im) { im.addEventListener('click', function () { lb.firstChild.src = im.src; lb.firstChild.alt = im.alt; lb.classList.add('on'); }); });
+  lb.addEventListener('click', function () { lb.classList.remove('on'); });
+  addEventListener('keydown', function (e) { if (e.key === 'Escape') lb.classList.remove('on'); });
 
   /* ---------- Démo jouable ---------- */
   var cv = document.getElementById('cv'), ctx = cv.getContext('2d');
@@ -659,12 +745,23 @@ var TEST_OUVERT = false;
     return 'rgb(' + m(r) + ',' + m(gg) + ',' + m(b) + ')'; }
   var cache = COL.map(function (h) { return { b: h, d: shade(h, -.55), l: shade(h, .45) }; });
   function drawBlock(x, y, k, lit, sel) {
-    var p = cache[k], s = S;
-    ctx.fillStyle = p.d; ctx.fillRect(x + 2, y + 2, s - 4, s - 4);
-    ctx.fillStyle = lit ? '#fff' : p.b; ctx.fillRect(x + 6, y + 6, s - 12, s - 12);
-    ctx.fillStyle = lit ? p.b : p.l; ctx.fillRect(x + 6, y + 6, s - 12, 6); ctx.fillRect(x + 6, y + 6, 6, s - 12);
-    ctx.fillStyle = p.d; ctx.fillRect(x + s / 2 - 5, y + s / 2 - 5, 10, 10);
-    if (sel) { ctx.strokeStyle = '#fff'; ctx.lineWidth = 3; ctx.strokeRect(x + 1.5, y + 1.5, s - 3, s - 3); }
+    var p = cache[k], s = S, c = COL[k], m = 3;
+    ctx.save();
+    ctx.shadowColor = c; ctx.shadowBlur = lit ? 18 : 8;
+    ctx.fillStyle = lit ? c : 'rgba(5,6,18,.92)'; ctx.fillRect(x + m, y + m, s - 2 * m, s - 2 * m);
+    ctx.shadowBlur = 0;
+    ctx.fillStyle = lit ? 'rgba(255,255,255,.35)' : p.d; ctx.globalAlpha = lit ? 1 : .45; ctx.fillRect(x + m, y + m, s - 2 * m, s - 2 * m); ctx.globalAlpha = 1;
+    ctx.strokeStyle = lit ? '#fff' : c; ctx.lineWidth = 3; ctx.strokeRect(x + m + 1.5, y + m + 1.5, s - 2 * m - 3, s - 2 * m - 3);
+    ctx.strokeStyle = lit ? '#031018' : c; ctx.fillStyle = lit ? '#031018' : c; ctx.lineWidth = 2.5;
+    var cx = x + s / 2, cy = y + s / 2, r = s * .2;
+    ctx.beginPath();
+    if (k === 0) { ctx.strokeRect(cx - r, cy - r, 2 * r, 2 * r); ctx.fillRect(cx - 2, cy - 2, 4, 4); }
+    else if (k === 1) { ctx.moveTo(cx, cy - r); ctx.lineTo(cx + r, cy + r * .8); ctx.lineTo(cx - r, cy + r * .8); ctx.closePath(); ctx.stroke(); }
+    else if (k === 2) { ctx.moveTo(cx + 2, cy - r); ctx.lineTo(cx - r * .7, cy + 1); ctx.lineTo(cx, cy + 1); ctx.lineTo(cx - 2, cy + r); ctx.lineTo(cx + r * .7, cy - 1); ctx.lineTo(cx, cy - 1); ctx.closePath(); ctx.fill(); }
+    else if (k === 3) { ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.stroke(); }
+    else { ctx.moveTo(cx - r, cy - r); ctx.lineTo(cx + r, cy + r); ctx.moveTo(cx + r, cy - r); ctx.lineTo(cx - r, cy + r); ctx.stroke(); }
+    if (sel) { ctx.strokeStyle = '#fff'; ctx.lineWidth = 2; ctx.strokeRect(x + .5, y + .5, s - 1, s - 1); }
+    ctx.restore();
   }
   var last = performance.now();
   function frame(t) {
