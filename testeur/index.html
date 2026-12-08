@@ -77,16 +77,16 @@
       "step": [
         {"@type": "HowToStep", "position": 1, "name": "Rejoindre le groupe des testeurs", "text": "Rejoindre le groupe Google hackoid-testeurs avec le même compte Google que sur le téléphone Android.", "url": "https://groups.google.com/g/hackoid-testeurs"},
         {"@type": "HowToStep", "position": 2, "name": "Activer l'accès au test", "text": "Ouvrir le lien du test Google Play avec le même compte Google et appuyer sur « Devenir testeur »."},
-        {"@type": "HowToStep", "position": 3, "name": "Installer et jouer", "text": "Installer Hackoid depuis Google Play et jouer de temps en temps pendant 14 jours en gardant le jeu installé."}
+        {"@type": "HowToStep", "position": 3, "name": "Installer et jouer", "text": "Installer Hackoid depuis Google Play et jouer de temps en temps pendant 14 jours d'affilée, sans quitter le groupe ni le programme de test et en gardant le jeu installé."}
       ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
         {"@type": "Question", "name": "HACKOID : Data Purge est-il gratuit ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Le jeu est gratuit et le test aussi. Aucun paiement n'est demandé pour devenir testeur."}},
-        {"@type": "Question", "name": "Comment devenir testeur de Hackoid ?", "acceptedAnswer": {"@type": "Answer", "text": "Rejoindre le groupe Google hackoid-testeurs avec son compte Google, activer l'accès au test sur Google Play avec le même compte, puis installer le jeu et le garder 14 jours."}},
+        {"@type": "Question", "name": "Comment devenir testeur de Hackoid ?", "acceptedAnswer": {"@type": "Answer", "text": "Rejoindre le groupe Google hackoid-testeurs avec son compte Google, activer l'accès au test sur Google Play avec le même compte, puis installer le jeu et rester inscrit 14 jours d'affilée."}},
         {"@type": "Question", "name": "Sur quels téléphones fonctionne Hackoid ?", "acceptedAnswer": {"@type": "Answer", "text": "Sur les téléphones Android 8.0 ou plus récents. Il n'y a pas de version iPhone pour l'instant."}},
-        {"@type": "Question", "name": "Quelles données sont utilisées pendant le test ?", "acceptedAnswer": {"@type": "Answer", "text": "Des statistiques de jeu comme les parties, les scores et la progression, pour équilibrer la difficulté. Le détail est dans la politique de confidentialité."}},
+        {"@type": "Question", "name": "Quelles données sont utilisées pendant le test ?", "acceptedAnswer": {"@type": "Answer", "text": "Ta progression reste sur ton téléphone : le jeu n'envoie ni tes parties ni tes scores. Le développeur voit seulement les statistiques anonymes de Google Play (installations, plantages) et les retours que tu lui envoies. Les publicités sont gérées par Unity LevelPlay. Le détail est dans la politique de confidentialité."}},
         {"@type": "Question", "name": "Qui développe Hackoid ?", "acceptedAnswer": {"@type": "Answer", "text": "Hackoid est développé par Tecomdom, un développeur indépendant basé à La Réunion."}}
       ]
     }
@@ -369,7 +369,7 @@ footer .cr{font:9px/2 var(--px);color:#56607e}
       <div>
         <div class="who">TRANSMISSION · DEVELOPPEUR</div>
         <p>Salut. Je suis le développeur de HACKOID, seul derrière le clavier, depuis La Réunion.</p>
-        <p>Le jeu est prêt. Mais pour qu'il sorte sur Google Play, je dois le faire tester par de vrais joueurs pendant 14 jours. Tes parties, ta progression et tes statistiques vont me montrer ce qui est trop dur, trop facile, ou juste addictif.</p>
+        <p>Le jeu est prêt. Mais pour qu'il sorte sur Google Play, je dois le faire tester par de vrais joueurs pendant 14 jours. Tes retours vont me montrer ce qui est trop dur, trop facile, ou juste addictif.</p>
         <p class="tw">J'ai besoin de toi dans l'équipe.</p>
       </div>
     </div>
@@ -466,7 +466,7 @@ footer .cr{font:9px/2 var(--px);color:#56607e}
           <div class="chk" aria-hidden="true">3</div>
           <div>
             <h3>Installer et jouer <em>14 jours</em> <span class="xp">+500 XP</span></h3>
-            <p>Installe Hackoid depuis Google Play, puis lance une partie de temps en temps. Garde le jeu installé jusqu'à la fin du test.</p>
+            <p>Installe Hackoid depuis Google Play, puis lance une partie de temps en temps. Pendant <b>14 jours d'affilée</b>, ne quitte ni le groupe ni le programme de test, et garde le jeu installé : sinon ta participation n'est pas comptée.</p>
             <a class="gbtn" id="b3" data-opt-in href="https://play.google.com/store/apps/details?id=com.tecomdom.hackoid" target="_blank" rel="noopener">INSTALLER HACKOID ▶</a>
           </div>
         </li>
@@ -480,7 +480,7 @@ footer .cr{font:9px/2 var(--px);color:#56607e}
     <div class="sh"><span class="no">05</span><h2 id="h-loot">Récompenses du testeur</h2></div>
     <div class="loot">
       <div class="item pf g"><video src="img/coffre.mp4" muted loop playsinline autoplay preload="none" data-lazy aria-label="Animation du coffre du jour dans Hackoid"></video><div class="rar r-leg">LEGENDAIRE</div><h3>Accès anticipé</h3><p>Tu joues à HACKOID avant sa sortie publique, avant tout le monde.</p></div>
-      <div class="item pf p"><canvas class="ico" data-ico="chart" width="14" height="14" aria-hidden="true"></canvas><div class="rar r-epi">EPIQUE</div><h3>Ta partie compte</h3><p>Ta progression et tes statistiques servent à équilibrer les 160 niveaux.</p></div>
+      <div class="item pf p"><canvas class="ico" data-ico="chart" width="14" height="14" aria-hidden="true"></canvas><div class="rar r-epi">EPIQUE</div><h3>Ton avis compte</h3><p>Tes retours servent à équilibrer les 160 niveaux.</p></div>
       <div class="item pf c"><canvas class="ico" data-ico="chat" width="14" height="14" aria-hidden="true"></canvas><div class="rar r-rare">RARE</div><h3>Ton avis change le jeu</h3><p>Un bug, une idée, un niveau qui t'a rendu fou : je lis tout et je corrige.</p></div>
     </div>
   </section>
@@ -492,12 +492,12 @@ footer .cr{font:9px/2 var(--px);color:#56607e}
       <div class="tb" aria-hidden="true"><i></i><i></i><i></i>&nbsp;hackoid@aide:~$</div>
       <div class="body">
         <details><summary>HACKOID : Data Purge est-il gratuit ?</summary><p>Oui. Le jeu est gratuit et le test aussi. Aucun paiement n'est demandé pour devenir testeur.</p></details>
-        <details><summary>Comment devenir testeur ?</summary><p>Rejoins le groupe des testeurs avec ton compte Google, active l'accès au test sur Google Play avec le même compte, puis installe le jeu et garde-le 14 jours.</p></details>
-        <details><summary>Que dois-je faire pendant le test ?</summary><p>Jouer quelques minutes de temps en temps et garder le jeu installé 14 jours. Si tu vois un bug ou si quelque chose te plaît (ou pas), écris-moi.</p></details>
+        <details><summary>Comment devenir testeur ?</summary><p>Rejoins le groupe des testeurs avec ton compte Google, active l'accès au test sur Google Play avec le même compte, puis installe le jeu et reste inscrit 14 jours d'affilée.</p></details>
+        <details><summary>Que dois-je faire pendant le test ?</summary><p>Jouer quelques minutes de temps en temps, rester inscrit et garder le jeu installé 14 jours d'affilée. Si tu vois un bug ou si quelque chose te plaît (ou pas), écris-moi.</p></details>
         <details><summary>Sur quels téléphones fonctionne Hackoid ?</summary><p>Sur les téléphones Android 8.0 ou plus récents. Pas de version iPhone pour l'instant.</p></details>
-        <details><summary>Quelles données sont utilisées ?</summary><p>Des statistiques de jeu (parties, scores, progression) pour équilibrer la difficulté. Le détail est dans la <a href="../">politique de confidentialité</a>.</p></details>
+        <details><summary>Quelles données sont utilisées ?</summary><p>Ta progression reste sur ton téléphone : le jeu ne m'envoie ni tes parties ni tes scores. Je vois seulement les statistiques anonymes de Google Play (installations, plantages) et les retours que tu m'envoies. Les publicités sont gérées par Unity LevelPlay. Le détail est dans la <a href="../">politique de confidentialité</a>.</p></details>
         <details><summary>Qui voit mon adresse e-mail ?</summary><p>Seul le propriétaire du groupe (Tecomdom) voit la liste des membres. Elle sert uniquement à t'ouvrir l'accès au test.</p></details>
-        <details><summary>Comment quitter le test ?</summary><p>Quand tu veux : quitte le groupe ou appuie sur « Quitter le programme » sur la page du test. Merci d'attendre la fin des 14 jours si possible.</p></details>
+        <details><summary>Comment quitter le test ?</summary><p>Quand tu veux : quitte le groupe ou appuie sur « Quitter le programme » sur la page du test. Attention : ta participation ne compte que si tu restes inscrit <b>14 jours d'affilée</b>. Si tu quittes le groupe ou le programme avant, elle n'est pas comptée, et si tu reviens, les 14 jours repartent de zéro.</p></details>
       </div>
     </div>
   </section>
