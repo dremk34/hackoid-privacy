@@ -3,81 +3,153 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Deviens testeur de Hackoid</title>
-<meta name="description" content="Rejoins le test fermé de HACKOID : Data Purge, jeu d'action-puzzle cyberpunk pour Android inspiré de Meteos. Gratuit, 3 étapes.">
-<meta property="og:title" content="Deviens testeur de HACKOID">
-<meta property="og:description" content="Jeu d'action-puzzle cyberpunk pour Android inspiré de Meteos. Test fermé gratuit, 3 étapes.">
-<meta name="theme-color" content="#07070f">
+<title>HACKOID : Data Purge — Deviens testeur</title>
+<meta name="description" content="Infiltre le réseau, purge les données. Rejoins les premiers testeurs de HACKOID : Data Purge, le jeu d'action-puzzle cyberpunk pour Android. Gratuit, 3 étapes.">
+<meta property="og:title" content="HACKOID : Data Purge — Deviens testeur">
+<meta property="og:description" content="Infiltre le réseau, purge les données. Rejoins les premiers testeurs du jeu cyberpunk pour Android. Gratuit, 3 étapes.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#05050d">
 <style>
-  :root{--bg:#07070f;--panel:#0e0f1d;--line:#1d2a3a;--ink:#e6f6ff;--mute:#9fb4bd;--cyan:#00f0ff;--pink:#ff2bd6;--gold:#ffc83d}
+  :root{--bg:#05050d;--panel:rgba(14,15,32,.78);--line:#1f2c44;--ink:#e8f7ff;--mute:#9db3c2;--cyan:#00f0ff;--pink:#ff2bd6;--gold:#ffc83d;--green:#39ff88}
   *{box-sizing:border-box}
-  body{margin:0;background:radial-gradient(1200px 600px at 50% -200px,#16163a 0%,var(--bg) 60%);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
-  main{max-width:640px;margin:0 auto;padding:40px 20px 64px}
-  .kicker{font:600 12px/1 ui-monospace,Consolas,monospace;letter-spacing:.18em;color:var(--pink);text-transform:uppercase}
-  h1{font-size:34px;line-height:1.1;margin:10px 0 12px;color:var(--cyan);text-shadow:0 0 18px rgba(0,240,255,.35)}
-  .lead{color:var(--mute);margin:0 0 28px}
-  .facts{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 32px;padding:0;list-style:none}
-  .facts li{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;color:var(--ink)}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+  /* fond : grille + blocs qui tombent */
+  .bg{position:fixed;inset:0;z-index:-1;background:
+    radial-gradient(900px 500px at 50% -120px,#1c1450 0%,transparent 70%),
+    radial-gradient(700px 400px at 100% 100%,#3a0a45 0%,transparent 70%),var(--bg)}
+  .bg::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(0,240,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(0,240,255,.07) 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(#000 0%,transparent 85%)}
+  .bg::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 1px,transparent 1px 3px);pointer-events:none}
+  .blk{position:fixed;top:-40px;width:18px;height:18px;border-radius:3px;opacity:.55;z-index:-1;animation:fall linear infinite}
+  @keyframes fall{to{transform:translateY(112vh) rotate(180deg)}}
+  main{max-width:720px;margin:0 auto;padding:0 20px 72px}
+  /* hero */
+  .hero{padding:64px 0 36px;text-align:center}
+  .tag{display:inline-flex;gap:8px;align-items:center;font:600 12px/1 ui-monospace,Consolas,monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--green);border:1px solid rgba(57,255,136,.35);background:rgba(57,255,136,.07);padding:8px 14px;border-radius:999px}
+  .tag i{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green);animation:blink 1.4s infinite}
+  @keyframes blink{50%{opacity:.25}}
+  h1{margin:22px 0 6px;font-size:clamp(44px,12vw,84px);line-height:.95;letter-spacing:.02em;font-weight:900;color:#fff;position:relative;text-shadow:0 0 28px rgba(0,240,255,.5)}
+  h1 .a{color:var(--cyan)}
+  h1::before,h1::after{content:attr(data-t);position:absolute;left:0;right:0;top:0;opacity:.6;mix-blend-mode:screen;pointer-events:none}
+  h1::before{color:var(--pink);transform:translate(2px,0);clip-path:inset(0 0 55% 0);animation:gl 3.2s infinite steps(1)}
+  h1::after{color:var(--cyan);transform:translate(-2px,0);clip-path:inset(55% 0 0 0);animation:gl 3.2s .4s infinite steps(1)}
+  @keyframes gl{0%,92%,100%{transform:translate(0)}93%{transform:translate(4px,-1px)}95%{transform:translate(-4px,1px)}97%{transform:translate(3px,0)}}
+  .sub{font:700 clamp(14px,3.6vw,18px)/1.2 ui-monospace,Consolas,monospace;letter-spacing:.42em;color:var(--pink);text-transform:uppercase;margin:0 0 26px}
+  .hook{font-size:clamp(18px,4.6vw,23px);line-height:1.4;max-width:560px;margin:0 auto 28px;color:var(--ink)}
+  .hook b{color:var(--cyan)}
+  .cta{display:inline-block;padding:16px 30px;border-radius:12px;font-weight:800;font-size:18px;text-decoration:none;color:#031018;background:linear-gradient(135deg,var(--cyan),#7affd9);box-shadow:0 0 0 1px rgba(0,240,255,.6),0 8px 34px rgba(0,240,255,.35);transition:transform .15s,box-shadow .15s}
+  .cta:hover{transform:translateY(-2px);box-shadow:0 0 0 1px var(--cyan),0 12px 44px rgba(0,240,255,.55)}
+  .micro{margin:14px 0 0;font-size:13px;color:var(--mute)}
+  /* chiffres */
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:34px 0 8px}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 8px;text-align:center;backdrop-filter:blur(6px)}
+  .stat b{display:block;font-size:26px;color:var(--gold);line-height:1.1}
+  .stat span{font-size:13px;color:var(--mute)}
+  /* sections */
+  h2.s{margin:54px 0 6px;font-size:13px;font-family:ui-monospace,Consolas,monospace;letter-spacing:.22em;color:var(--pink);text-transform:uppercase}
+  h2.t{margin:0 0 18px;font-size:clamp(24px,6vw,32px);line-height:1.15}
+  .cards{display:grid;gap:12px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 20px;backdrop-filter:blur(6px)}
+  .card h3{margin:0 0 4px;font-size:17px;color:var(--cyan)}
+  .card p{margin:0;color:var(--mute);font-size:15px}
+  /* étapes */
   ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-  .step{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 18px 18px 64px;position:relative}
-  .step::before{content:attr(data-n);position:absolute;left:18px;top:16px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:var(--bg);background:var(--cyan);box-shadow:0 0 14px rgba(0,240,255,.5)}
-  .step h2{font-size:18px;margin:2px 0 6px}
-  .step p{margin:0 0 12px;color:var(--mute);font-size:15px}
-  .btn{display:inline-block;padding:11px 18px;border-radius:10px;background:var(--cyan);color:var(--bg);font-weight:700;text-decoration:none}
+  .step{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px 20px 20px 70px;position:relative;backdrop-filter:blur(6px)}
+  .step::before{content:attr(data-n);position:absolute;left:18px;top:18px;width:38px;height:38px;border-radius:10px;display:grid;place-items:center;font-weight:800;font-size:18px;color:#031018;background:var(--cyan);box-shadow:0 0 16px rgba(0,240,255,.55)}
+  .step h3{font-size:18px;margin:2px 0 6px}
+  .step p{margin:0 0 14px;color:var(--mute);font-size:15px}
+  .btn{display:inline-block;padding:11px 20px;border-radius:10px;background:var(--cyan);color:#031018;font-weight:700;text-decoration:none}
   .btn:hover{filter:brightness(1.1)}
   .btn.off{background:transparent;color:var(--mute);border:1px dashed var(--line);pointer-events:none}
-  .note{margin:28px 0 0;padding:14px 16px;border-left:3px solid var(--gold);background:rgba(255,200,61,.06);border-radius:6px;font-size:15px}
-  h3{color:var(--pink);font-size:18px;margin:40px 0 8px}
-  details{border-bottom:1px solid var(--line);padding:10px 0}
+  .note{margin:20px 0 0;padding:14px 16px;border-left:3px solid var(--gold);background:rgba(255,200,61,.07);border-radius:8px;font-size:14.5px;color:var(--ink)}
+  details{border-bottom:1px solid var(--line);padding:12px 0}
   summary{cursor:pointer;font-weight:600}
   details p{color:var(--mute);margin:8px 0 0;font-size:15px}
+  .final{text-align:center;margin-top:56px;padding:34px 20px;border:1px solid rgba(255,43,214,.4);border-radius:18px;background:linear-gradient(160deg,rgba(255,43,214,.12),rgba(0,240,255,.08))}
+  .final h2{margin:0 0 8px;font-size:clamp(22px,6vw,30px)}
+  .final p{margin:0 0 20px;color:var(--mute)}
   a{color:var(--cyan)}
-  footer{margin-top:40px;color:var(--mute);font-size:13px}
+  footer{margin-top:40px;color:var(--mute);font-size:13px;text-align:center}
+  @media (prefers-reduced-motion:reduce){.blk,h1::before,h1::after,.tag i{animation:none}}
+  @media (max-width:420px){.step{padding-left:64px}.stats{gap:8px}}
 </style>
 </head>
 <body>
+<div class="bg"></div>
+<script>
+  /* blocs décoratifs qui tombent */
+  (function(){var c=["#00f0ff","#ff2bd6","#ffc83d","#39ff88"];
+    if(matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+    for(var i=0;i<16;i++){var b=document.createElement("div");b.className="blk";
+      b.style.left=(Math.random()*100)+"vw";b.style.background=c[i%4];b.style.boxShadow="0 0 12px "+c[i%4];
+      b.style.animationDuration=(9+Math.random()*12)+"s";b.style.animationDelay=(-Math.random()*20)+"s";
+      b.style.transform="scale("+(0.6+Math.random()*1.2)+")";document.body.appendChild(b);}})();
+</script>
+
 <main>
-  <div class="kicker">Test fermé · Android</div>
-  <h1>Deviens testeur de HACKOID</h1>
-  <p class="lead">Un jeu d'action-puzzle cyberpunk inspiré de Meteos, codé en solo depuis La Réunion. Pour sortir sur Google Play, il me faut des testeurs pendant 14 jours. Ça prend 2 minutes.</p>
+  <header class="hero">
+    <span class="tag"><i></i>Accès anticipé · Android</span>
+    <h1 data-t="HACKOID"><span class="a">HACK</span>OID</h1>
+    <p class="sub">Data Purge</p>
+    <p class="hook">Le réseau est infecté. <b>Infiltre-le, aligne les blocs, purge les données</b> avant qu'il ne soit trop tard.</p>
+    <a class="cta" href="#rejoindre">Devenir testeur</a>
+    <p class="micro">Gratuit · 2 minutes · Un compte Google suffit</p>
 
-  <ul class="facts">
-    <li>Gratuit</li>
-    <li>Android 8 ou plus</li>
-    <li>Un compte Google</li>
-    <li>14 jours</li>
-  </ul>
+    <div class="stats">
+      <div class="stat"><b>0 €</b><span>100 % gratuit</span></div>
+      <div class="stat"><b>3</b><span>étapes</span></div>
+      <div class="stat"><b>14 j</b><span>pour tester</span></div>
+    </div>
+  </header>
 
+  <h2 class="s">// Pourquoi toi</h2>
+  <h2 class="t">Les premiers à jouer façonnent le jeu</h2>
+  <div class="cards">
+    <div class="card"><h3>Joue avant tout le monde</h3><p>Tu as accès au jeu en avant-première, bien avant sa sortie publique sur Google Play.</p></div>
+    <div class="card"><h3>Ta progression compte</h3><p>Tes parties et ta progression m'aident à voir ce qui est trop dur, trop facile ou tout simplement fun, pour équilibrer le jeu.</p></div>
+    <div class="card"><h3>Ton avis change le jeu</h3><p>Un bug, une idée, un truc qui t'a énervé ? Dis-le-moi : je suis seul développeur, je lis tout.</p></div>
+  </div>
+
+  <h2 class="s" id="rejoindre">// Rejoindre</h2>
+  <h2 class="t">3 étapes, et c'est parti</h2>
   <ol class="steps">
     <li class="step" data-n="1">
-      <h2>Rejoins le groupe des testeurs</h2>
+      <h3>Rejoins le groupe des testeurs</h3>
       <p>Clique sur « Rejoindre le groupe » avec le <b>même compte Google que sur ton téléphone</b>. Sans ça, les étapes suivantes ne marcheront pas.</p>
       <a class="btn" href="https://groups.google.com/g/hackoid-testeurs" target="_blank" rel="noopener">Rejoindre le groupe</a>
     </li>
     <li class="step" data-n="2">
-      <h2>Active le test</h2>
-      <p data-when-closed>Le test ouvre le <b>1er janvier 2027</b>. Rejoins le groupe dès maintenant : tu recevras un e-mail le jour J.</p>
+      <h3>Active ton accès au test</h3>
+      <p data-when-closed>Une fois dans le groupe, tu seras prévenu dès que ton accès au test est ouvert. Reviens sur cette page : le bouton s'activera ici.</p>
       <p data-when-open hidden>Ouvre le lien avec le même compte Google et appuie sur « Devenir testeur ».</p>
       <a class="btn" data-opt-in href="https://play.google.com/apps/testing/com.tecomdom.hackoid" target="_blank" rel="noopener">Devenir testeur</a>
     </li>
     <li class="step" data-n="3">
-      <h2>Installe et joue</h2>
+      <h3>Installe et joue</h3>
       <p>Installe Hackoid depuis Google Play, puis lance une partie de temps en temps pendant 14 jours. Garde le jeu installé jusqu'à la fin du test.</p>
       <a class="btn" data-opt-in href="https://play.google.com/store/apps/details?id=com.tecomdom.hackoid" target="_blank" rel="noopener">Installer Hackoid</a>
     </li>
   </ol>
-
   <p class="note">Si un lien affiche « introuvable », vérifie que tu as bien rejoint le groupe (étape 1) avec le même compte Google, puis réessaie quelques minutes plus tard.</p>
 
-  <h3>Questions</h3>
+  <h2 class="s">// FAQ</h2>
+  <h2 class="t">Questions fréquentes</h2>
   <details><summary>Est-ce que c'est payant ?</summary><p>Non. Le jeu est gratuit, le test aussi. Aucun paiement n'est demandé.</p></details>
-  <details><summary>Que dois-je faire exactement ?</summary><p>Jouer quelques minutes de temps en temps et garder le jeu installé 14 jours. Si tu vois un bug ou si quelque chose te plaît (ou pas), dis-le-moi : ton avis compte.</p></details>
+  <details><summary>Que dois-je faire exactement ?</summary><p>Jouer quelques minutes de temps en temps et garder le jeu installé 14 jours. Si tu vois un bug ou si quelque chose te plaît (ou pas), dis-le-moi.</p></details>
+  <details><summary>Quelles données sont utilisées ?</summary><p>Des statistiques de jeu (parties, scores, progression) pour améliorer l'équilibrage. Le détail est dans la <a href="../">politique de confidentialité</a>.</p></details>
   <details><summary>Qui voit mon adresse e-mail ?</summary><p>Seul le propriétaire du groupe (Tecomdom) voit la liste des membres. Elle sert uniquement à t'ouvrir l'accès au test.</p></details>
   <details><summary>J'ai un iPhone, je peux tester ?</summary><p>Pas pour l'instant : Hackoid sort d'abord sur Android.</p></details>
   <details><summary>Comment quitter le test ?</summary><p>Quand tu veux : quitte le groupe ou appuie sur « Quitter le programme » sur la page du test. Merci d'attendre la fin des 14 jours si possible.</p></details>
 
+  <section class="final">
+    <h2>Prêt à purger le réseau ?</h2>
+    <p>Rejoins les premiers testeurs de HACKOID.</p>
+    <a class="cta" href="https://groups.google.com/g/hackoid-testeurs" target="_blank" rel="noopener">Rejoindre le groupe</a>
+  </section>
+
   <footer>HACKOID : Data Purge — Tecomdom, La Réunion · <a href="../">Politique de confidentialité</a></footer>
 </main>
+
 <script>
   /* Passer à true quand la version du test fermé est publiée dans Play Console */
   var TEST_OUVERT = false;
@@ -85,7 +157,7 @@
     document.querySelectorAll('[data-when-closed]').forEach(function (e) { e.hidden = true; });
     document.querySelectorAll('[data-when-open]').forEach(function (e) { e.hidden = false; });
   } else {
-    document.querySelectorAll('[data-opt-in]').forEach(function (a) { a.classList.add('off'); a.removeAttribute('href'); a.textContent = 'Disponible le 1er janvier'; });
+    document.querySelectorAll('[data-opt-in]').forEach(function (a) { a.classList.add('off'); a.removeAttribute('href'); a.textContent = 'Bientôt débloqué'; });
   }
 </script>
 </body>
